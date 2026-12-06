@@ -1,0 +1,24 @@
+USGS Data Release "Fault Rupture Mapping of the 6 February 2023 Kahramanmaraş, Türkiye, Earthquake Sequence from Satellite Data"
+
+Citation:  Reitman, N.G., Briggs, R.W., Barnhart, W.D., Thompson Jobe, J.A., DuRoss, C.B., Hatem, A.E., Gold, R.D., Akçiz, S., Koehler, R.D., Mejstrik, J.D., Collett, C., 2023, Fault rupture mapping of the 6 February 2023 Kahramanmaraş, Türkiye, earthquake sequence from satellite data (v1.1, February 2024): U.S. Geological Survey data release, https://doi.org/10.5066/P985I7U2.
+
+Revision History
+First release:  June, 2023
+Revision 1.1:  February, 2024
+
+V1.1 Summary of Changes
+
+A minor update, version 1.1 contains new "simple_fault" and "surface_rupture lines" files. 
+The "simple_fault" linework has been updated to include the correct orientation of the northern Narlı fault, 
+checked on WorldView images and on the ground, as well as minor adjustments to align with field data and 
+"surface_rupture_lines". 
+
+The "surface_rupture_lines" linework has been updated with minor additional fault 
+traces that were overlooked in v1.0 and updated locations of some surface rupture lines to agree with 
+on-the-ground reconnaissance. 
+
+The "observation_gaps" and "imagery_coverage" files have not changed and remain 
+based on WorldView images available at the end of March 2023. 
+
+The original (v1.0) "simple_fault" and "surface_rupture_lines" files can be obtained by emailing nreitman@usgs.gov.
+

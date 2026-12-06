@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Interior",
+    "x_over_vT": 4.0,
+    "x_over_L": 115.38461538461537,
+    "y_over_L": 0.3,
+    "marker": "o",
+    "finite_ratio": 1.2064302753587424,
+    "steady_ratio": 1.2261730019407204,
+    "waveform_file": "interior_0.60.npz"
+  },
+  {
+    "name": "Start-up",
+    "x_over_vT": 0.25,
+    "x_over_L": 7.211538461538461,
+    "y_over_L": 2.8846153846153846,
+    "marker": "s",
+    "finite_ratio": 1.5599213086701142,
+    "steady_ratio": 0.8430109146655298,
+    "waveform_file": "start-up_0.60.npz"
+  }
+]

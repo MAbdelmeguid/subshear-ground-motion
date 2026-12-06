@@ -1,0 +1,266 @@
+{
+  "spectral_v0.60": {
+    "method": "spectral_record",
+    "inputs": {
+      "speed": 0.6,
+      "spatial_samples": 64,
+      "time_samples": 256,
+      "time_period": 32.0,
+      "spatial_period": 128.0,
+      "damping": 0.5,
+      "end_time": 24,
+      "ylines": [
+        0.05,
+        0.1,
+        0.5
+      ],
+      "stations": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        6.0,
+        7.0,
+        7.5,
+        7.75
+      ],
+      "tag": ""
+    }
+  },
+  "spectral_v0.60_refined": {
+    "method": "spectral_record",
+    "inputs": {
+      "speed": 0.6,
+      "spatial_samples": 128,
+      "time_samples": 512,
+      "time_period": 64.0,
+      "spatial_period": 128.0,
+      "damping": 0.25,
+      "end_time": 24,
+      "ylines": [
+        0.05,
+        0.1,
+        0.5
+      ],
+      "stations": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        6.0,
+        7.0,
+        7.5,
+        7.75
+      ],
+      "tag": "_refined"
+    }
+  },
+  "spectral_v0.90": {
+    "method": "spectral_record",
+    "inputs": {
+      "speed": 0.9,
+      "spatial_samples": 64,
+      "time_samples": 256,
+      "time_period": 32.0,
+      "spatial_period": 128.0,
+      "damping": 0.5,
+      "end_time": 24,
+      "ylines": [
+        0.05,
+        0.1,
+        0.5
+      ],
+      "stations": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        6.0,
+        7.0,
+        7.5,
+        7.75
+      ],
+      "tag": ""
+    }
+  },
+  "spectral_v0.90_refined": {
+    "method": "spectral_record",
+    "inputs": {
+      "speed": 0.9,
+      "spatial_samples": 128,
+      "time_samples": 512,
+      "time_period": 64.0,
+      "spatial_period": 128.0,
+      "damping": 0.25,
+      "end_time": 24,
+      "ylines": [
+        0.05,
+        0.1,
+        0.5
+      ],
+      "stations": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        6.0,
+        7.0,
+        7.5,
+        7.75
+      ],
+      "tag": "_refined"
+    }
+  },
+  "v0.60_n160_boundary": {
+    "method": "finite_difference",
+    "inputs": {
+      "speed": 0.6,
+      "cells": 160,
+      "margin": 12.0,
+      "height": 12.0,
+      "sponge": 4.0,
+      "cfl": 0.55,
+      "end_time": 18,
+      "fault_length": 8.0,
+      "taper": 0.5,
+      "tag": "_boundary",
+      "ylines": [
+        0.05,
+        0.1,
+        0.5
+      ],
+      "stations": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        6.0,
+        7.0,
+        7.5,
+        7.75
+      ]
+    }
+  },
+  "v0.60_n80_boundary": {
+    "method": "finite_difference",
+    "inputs": {
+      "speed": 0.6,
+      "cells": 80,
+      "margin": 12.0,
+      "height": 12.0,
+      "sponge": 4.0,
+      "cfl": 0.55,
+      "end_time": 24,
+      "fault_length": 8.0,
+      "taper": 0.5,
+      "tag": "_boundary",
+      "ylines": [
+        0.05,
+        0.1,
+        0.5
+      ],
+      "stations": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        6.0,
+        7.0,
+        7.5,
+        7.75
+      ]
+    }
+  },
+  "v0.90_n160_boundary": {
+    "method": "finite_difference",
+    "inputs": {
+      "speed": 0.9,
+      "cells": 160,
+      "margin": 12.0,
+      "height": 12.0,
+      "sponge": 4.0,
+      "cfl": 0.55,
+      "end_time": 18,
+      "fault_length": 8.0,
+      "taper": 0.5,
+      "tag": "_boundary",
+      "ylines": [
+        0.05,
+        0.1,
+        0.5
+      ],
+      "stations": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        6.0,
+        7.0,
+        7.5,
+        7.75
+      ]
+    }
+  },
+  "v0.90_n80_boundary": {
+    "method": "finite_difference",
+    "inputs": {
+      "speed": 0.9,
+      "cells": 80,
+      "margin": 12.0,
+      "height": 12.0,
+      "sponge": 4.0,
+      "cfl": 0.55,
+      "end_time": 24,
+      "fault_length": 8.0,
+      "taper": 0.5,
+      "tag": "_boundary",
+      "ylines": [
+        0.05,
+        0.1,
+        0.5
+      ],
+      "stations": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        6.0,
+        7.0,
+        7.5,
+        7.75
+      ]
+    }
+  },
+  "map_0.60": {
+    "method": "peak_map",
+    "inputs": {
+      "speed": 0.6,
+      "spatial_samples": 128,
+      "near_field_samples": 256,
+      "closest_samples": 512,
+      "time_samples": 512,
+      "time_period": 64.0,
+      "damping": 0.25
+    }
+  },
+  "map_0.90": {
+    "method": "peak_map",
+    "inputs": {
+      "speed": 0.9,
+      "spatial_samples": 128,
+      "near_field_samples": 256,
+      "closest_samples": 512,
+      "time_samples": 512,
+      "time_period": 64.0,
+      "damping": 0.25
+    }
+  }
+}

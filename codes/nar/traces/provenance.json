@@ -1,0 +1,27 @@
+{
+  "doi": "10.5066/P985I7U2",
+  "sciencebase_item": "644ad9afd34e45f6ddccf736",
+  "version": "1.1, February 2024",
+  "downloads": [
+    {
+      "name": "ReadMe.txt",
+      "url": "https://www.sciencebase.gov/catalog/file/get/644ad9afd34e45f6ddccf736?f=__disk__9f%2F3c%2F73%2F9f3c734d610e9aaafa2dfc2563aa424bbc81e246",
+      "sha256": "cdcbcf9912af64bf36fc4c8d0e6231a0b12a9583197b4fd87652c406aafa7828"
+    },
+    {
+      "name": "V1.1 Summary of Changes.txt",
+      "url": "https://www.sciencebase.gov/catalog/file/get/644ad9afd34e45f6ddccf736?f=__disk__38%2F1c%2Fa2%2F381ca29bdf5f60b26edeb8617ce4bd9cfcf10da4",
+      "sha256": "5665bbf24a7b27723b0669b96f0250ccce8823e0b9eb50799876501009f95257"
+    },
+    {
+      "name": "simple_fault_v1.1_202402_allformats.zip",
+      "url": "https://www.sciencebase.gov/catalog/file/get/644ad9afd34e45f6ddccf736?f=__disk__28%2Fa0%2F47%2F28a047f60d9f4a658659d499cc66749713aaf5b3",
+      "sha256": "7f697ba6bc8529c5edacba2098995fe324f6c84dc2037e07ee9c8f6301946614"
+    },
+    {
+      "name": "surface_rupture_lines_v1.1_202402_allformats.zip",
+      "url": "https://www.sciencebase.gov/catalog/file/get/644ad9afd34e45f6ddccf736?f=__disk__88%2F12%2F7b%2F88127bb5507bcaa47277b1d87553e0aefa86353a",
+      "sha256": "d7ca7a836d4fb8dd4f84fe6d71aa098d0ed04e0f21064548dd193f50a1b8d493"
+    }
+  ]
+}

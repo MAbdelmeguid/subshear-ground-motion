@@ -1,0 +1,43 @@
+{
+  "source": "Rosakis et al. (2025), Figure 2a, doi:10.1038/s41561-025-01707-2",
+  "window_s": [
+    6.67,
+    8.23
+  ],
+  "published_arrival_ratio": 1.2,
+  "guide_columns": [
+    "left_time_s",
+    "right_time_s",
+    "velocity_m_s"
+  ],
+  "guides": {
+    "FP": [
+      [
+        6.562,
+        7.549,
+        -0.18385
+      ],
+      [
+        6.845,
+        7.56,
+        0.90189
+      ]
+    ],
+    "FN": [
+      [
+        6.598,
+        7.439,
+        0.08545
+      ],
+      [
+        6.89,
+        7.48,
+        -0.84138
+      ]
+    ]
+  },
+  "arrow_time_s": {
+    "FP": 7.388,
+    "FN": 7.229
+  }
+}

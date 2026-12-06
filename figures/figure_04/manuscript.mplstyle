@@ -1,0 +1,45 @@
+# Author-selected plotting style, 14 November 2026.
+# Visual reference: reference_velocity_panels.png.
+# Use serif/LaTeX labels, boxed axes, inward ticks, small panel letters,
+# signed red-positive/blue-negative fields and blue/orange component curves. Put physical definitions in the caption.
+# Preserve the manuscript's variable names and normalization for each figure.
+# For a full-width figure, export a 7.6-inch-wide canvas without tight cropping.
+# At a fractional manuscript width, scale the canvas width by that same fraction.
+text.usetex: True
+text.latex.preamble: \usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amsmath}
+font.family: serif
+font.size: 13
+mathtext.fontset: cm
+axes.labelsize: 15
+axes.titlesize: 12
+axes.linewidth: 0.8
+axes.edgecolor: 0.25
+axes.facecolor: white
+axes.spines.top: True
+axes.spines.bottom: True
+axes.spines.left: True
+axes.spines.right: True
+axes.unicode_minus: False
+xtick.labelsize: 12
+ytick.labelsize: 12
+xtick.direction: in
+ytick.direction: in
+xtick.top: True
+ytick.right: True
+xtick.major.size: 5
+ytick.major.size: 5
+xtick.major.width: 0.7
+ytick.major.width: 0.7
+lines.linewidth: 2
+legend.frameon: False
+legend.fontsize: 9
+legend.title_fontsize: 9
+grid.color: 0.88
+grid.linewidth: 0.7
+axes.grid: False
+axes.axisbelow: True
+figure.facecolor: white
+savefig.facecolor: white
+savefig.dpi: 220
+pdf.fonttype: 42
+ps.fonttype: 42

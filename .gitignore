@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.venv/
+/figures/figure_*/figure.pdf
+/codes/*/results/
+/scratch/
+/movie_output/
